@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1011,
+  "structure": "umbrella",
+  "slug": "bestbrisbanerestaurants-151",
+  "project": "restaurants-brisbane-questions-to-ask-44c8ec827343d6a95a274e407",
+  "parent_t1_ref": "bestbrisbanerestaurants-012",
+  "node_role": "buffer",
+  "money_target": "bestbrisbanerestaurants.com.au",
+  "primary_kw": "restaurants brisbane questions to ask",
+  "intended_url": "http://restaurants-brisbane-questions-to-ask-44c8ec827343d6a95a274e407.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "33e6322a3a1372c2",
+  "links": [
+    {
+      "target_url": "https://sites-e470-1.web.app/restaurants-brisbane-012/",
+      "anchor": "the full guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
